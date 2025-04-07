@@ -1,5 +1,5 @@
 aiocoap==0.2
-bottle==0.12.9
+bottle==0.12.20
 cov-core==1.15.0
 coverage==4.2
 enum-compat==0.0.2
